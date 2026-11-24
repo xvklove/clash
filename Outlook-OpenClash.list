@@ -1,9 +1,10 @@
-# Outlook / Microsoft 365 - OpenClash Mihomo rule-provider
-# Format: classical
-# Based on Microsoft 365 endpoint documentation (Worldwide)
-# Use this file with rule-provider behavior: classical
-#
+# Outlook / Microsoft 365
+# OpenClash / Mihomo
+# behavior: classical
+
+# ==============================
 # Outlook / Exchange Online
+# ==============================
 DOMAIN,outlook.cloud.microsoft
 DOMAIN,outlook.office.com
 DOMAIN,outlook.office365.com
@@ -15,7 +16,9 @@ DOMAIN,autodiscover.outlook.com
 DOMAIN-SUFFIX,outlookmobile.com
 DOMAIN-SUFFIX,acompli.net
 
-# Microsoft account / Outlook authentication
+# ==============================
+# Microsoft Account / 登录 / 注册
+# ==============================
 DOMAIN,login.microsoftonline.com
 DOMAIN,login.microsoft.com
 DOMAIN,login.windows.net
@@ -30,6 +33,7 @@ DOMAIN,autologon.microsoftazuread-sso.com
 DOMAIN,account.activedirectory.windowsazure.com
 DOMAIN,accounts.accesscontrol.windows.net
 DOMAIN,enterpriseregistration.windows.net
+
 DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,microsoftonline-p.com
 DOMAIN-SUFFIX,msauth.net
@@ -41,7 +45,9 @@ DOMAIN-SUFFIX,auth.microsoft.com
 DOMAIN-SUFFIX,phonefactor.net
 DOMAIN-SUFFIX,hip.live.com
 
-# Outlook web / Microsoft 365 shared endpoints
+# ==============================
+# Microsoft 365 / Office
+# ==============================
 DOMAIN-SUFFIX,cloud.microsoft
 DOMAIN-SUFFIX,static.microsoft
 DOMAIN-SUFFIX,usercontent.microsoft
@@ -51,5 +57,14 @@ DOMAIN-SUFFIX,online.office.com
 DOMAIN,office.live.com
 DOMAIN-SUFFIX,office365.com
 
-# Outlook mobile / Microsoft account integrations
+# ==============================
+# Microsoft Account / Live
+# ==============================
 DOMAIN,storage.live.com
+
+# ==============================
+# Microsoft CDN / 静态资源
+# ==============================
+DOMAIN-SUFFIX,azureedge.net
+DOMAIN-SUFFIX,akamaized.net
+DOMAIN-SUFFIX,msedge.net
