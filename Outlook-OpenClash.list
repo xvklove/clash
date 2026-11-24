@@ -1,0 +1,55 @@
+# Outlook / Microsoft 365 - OpenClash Mihomo rule-provider
+# Format: classical
+# Based on Microsoft 365 endpoint documentation (Worldwide)
+# Use this file with rule-provider behavior: classical
+#
+# Outlook / Exchange Online
+DOMAIN,outlook.cloud.microsoft
+DOMAIN,outlook.office.com
+DOMAIN,outlook.office365.com
+DOMAIN-SUFFIX,outlook.com
+DOMAIN-SUFFIX,protection.outlook.com
+DOMAIN-SUFFIX,mail.protection.outlook.com
+DOMAIN,smtp.office365.com
+DOMAIN,autodiscover.outlook.com
+DOMAIN-SUFFIX,outlookmobile.com
+DOMAIN-SUFFIX,acompli.net
+
+# Microsoft account / Outlook authentication
+DOMAIN,login.microsoftonline.com
+DOMAIN,login.microsoft.com
+DOMAIN,login.windows.net
+DOMAIN,login.live.com
+DOMAIN,account.live.com
+DOMAIN,signup.live.com
+DOMAIN,device.login.microsoftonline.com
+DOMAIN,ccs.login.microsoftonline.com
+DOMAIN,logincert.microsoftonline.com
+DOMAIN,loginex.microsoftonline.com
+DOMAIN,autologon.microsoftazuread-sso.com
+DOMAIN,account.activedirectory.windowsazure.com
+DOMAIN,accounts.accesscontrol.windows.net
+DOMAIN,enterpriseregistration.windows.net
+DOMAIN-SUFFIX,microsoftonline.com
+DOMAIN-SUFFIX,microsoftonline-p.com
+DOMAIN-SUFFIX,msauth.net
+DOMAIN-SUFFIX,msauthimages.net
+DOMAIN-SUFFIX,msftauth.net
+DOMAIN-SUFFIX,msftauthimages.net
+DOMAIN-SUFFIX,msftidentity.com
+DOMAIN-SUFFIX,auth.microsoft.com
+DOMAIN-SUFFIX,phonefactor.net
+DOMAIN-SUFFIX,hip.live.com
+
+# Outlook web / Microsoft 365 shared endpoints
+DOMAIN-SUFFIX,cloud.microsoft
+DOMAIN-SUFFIX,static.microsoft
+DOMAIN-SUFFIX,usercontent.microsoft
+DOMAIN-SUFFIX,office.net
+DOMAIN-SUFFIX,officeapps.live.com
+DOMAIN-SUFFIX,online.office.com
+DOMAIN,office.live.com
+DOMAIN-SUFFIX,office365.com
+
+# Outlook mobile / Microsoft account integrations
+DOMAIN,storage.live.com
