@@ -1,10 +1,14 @@
-# Outlook / Microsoft 365
+
+# =====================================================
+# Outlook + Microsoft Account + Microsoft 365
 # OpenClash / Mihomo
 # behavior: classical
+# Recommended policy: DIRECT
+# =====================================================
 
-# ==============================
-# Outlook / Exchange Online
-# ==============================
+# -----------------------------
+# 1. Outlook / Exchange Online
+# -----------------------------
 DOMAIN,outlook.cloud.microsoft
 DOMAIN,outlook.office.com
 DOMAIN,outlook.office365.com
@@ -13,18 +17,23 @@ DOMAIN-SUFFIX,protection.outlook.com
 DOMAIN-SUFFIX,mail.protection.outlook.com
 DOMAIN,smtp.office365.com
 DOMAIN,autodiscover.outlook.com
+DOMAIN,autodiscover-s.outlook.com
 DOMAIN-SUFFIX,outlookmobile.com
 DOMAIN-SUFFIX,acompli.net
+DOMAIN,substrate.office.com
+DOMAIN,attachments.office.net
+DOMAIN,officeclient.microsoft.com
 
-# ==============================
-# Microsoft Account / 登录 / 注册
-# ==============================
-DOMAIN,login.microsoftonline.com
-DOMAIN,login.microsoft.com
-DOMAIN,login.windows.net
+# -----------------------------
+# 2. Outlook 注册 / Microsoft Account
+# -----------------------------
+DOMAIN,signup.live.com
 DOMAIN,login.live.com
 DOMAIN,account.live.com
-DOMAIN,signup.live.com
+DOMAIN,account.microsoft.com
+DOMAIN,login.microsoft.com
+DOMAIN,login.microsoftonline.com
+DOMAIN,login.windows.net
 DOMAIN,device.login.microsoftonline.com
 DOMAIN,ccs.login.microsoftonline.com
 DOMAIN,logincert.microsoftonline.com
@@ -33,7 +42,9 @@ DOMAIN,autologon.microsoftazuread-sso.com
 DOMAIN,account.activedirectory.windowsazure.com
 DOMAIN,accounts.accesscontrol.windows.net
 DOMAIN,enterpriseregistration.windows.net
-
+DOMAIN,auth.gfx.ms
+DOMAIN,c.live.com
+DOMAIN,mem.gfx.ms
 DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,microsoftonline-p.com
 DOMAIN-SUFFIX,msauth.net
@@ -41,30 +52,64 @@ DOMAIN-SUFFIX,msauthimages.net
 DOMAIN-SUFFIX,msftauth.net
 DOMAIN-SUFFIX,msftauthimages.net
 DOMAIN-SUFFIX,msftidentity.com
+DOMAIN-SUFFIX,msidentity.com
 DOMAIN-SUFFIX,auth.microsoft.com
 DOMAIN-SUFFIX,phonefactor.net
 DOMAIN-SUFFIX,hip.live.com
 
-# ==============================
-# Microsoft 365 / Office
-# ==============================
+# -----------------------------
+# 3. Microsoft 365 / Office
+# -----------------------------
 DOMAIN-SUFFIX,cloud.microsoft
 DOMAIN-SUFFIX,static.microsoft
 DOMAIN-SUFFIX,usercontent.microsoft
 DOMAIN-SUFFIX,office.net
 DOMAIN-SUFFIX,officeapps.live.com
 DOMAIN-SUFFIX,online.office.com
-DOMAIN,office.live.com
 DOMAIN-SUFFIX,office365.com
+DOMAIN-SUFFIX,office.com
+DOMAIN,office.live.com
+DOMAIN,officeredir.microsoft.com
+DOMAIN,officepreviewredir.microsoft.com
+DOMAIN,go.microsoft.com
+DOMAIN,officecdn.microsoft.com
 
-# ==============================
-# Microsoft Account / Live
-# ==============================
+# -----------------------------
+# 4. Microsoft Live / Account
+# -----------------------------
 DOMAIN,storage.live.com
+DOMAIN,login.windows-ppe.net
+DOMAIN,account.live.com
+DOMAIN,signup.live.com
 
-# ==============================
-# Microsoft CDN / 静态资源
-# ==============================
+# -----------------------------
+# 5. Microsoft Verification / CAPTCHA
+# -----------------------------
+DOMAIN,c.bing.com
+DOMAIN,client.wns.windows.com
+DOMAIN,dc.services.visualstudio.com
+DOMAIN,crl.microsoft.com
+DOMAIN-SUFFIX,aria.microsoft.com
+DOMAIN-SUFFIX,events.data.microsoft.com
+
+# -----------------------------
+# 6. Microsoft CDN / Static Resources
+# Only specific Microsoft resources; avoid forcing
+# all shared CDN traffic to DIRECT.
+# -----------------------------
 DOMAIN-SUFFIX,azureedge.net
-DOMAIN-SUFFIX,akamaized.net
 DOMAIN-SUFFIX,msedge.net
+DOMAIN-SUFFIX,akamaized.net
+DOMAIN,ajax.aspnetcdn.com
+DOMAIN,auth.gfx.ms
+
+# -----------------------------
+# 7. Outlook Mail Protection
+# -----------------------------
+DOMAIN-SUFFIX,mx.microsoft
+DOMAIN-SUFFIX,protection.outlook.com
+DOMAIN-SUFFIX,mail.protection.outlook.com
+
+# -----------------------------
+# End
+# =====================================================
