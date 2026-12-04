@@ -1,115 +1,115 @@
-
-# =====================================================
-# Outlook + Microsoft Account + Microsoft 365
-# OpenClash / Mihomo
-# behavior: classical
-# Recommended policy: DIRECT
-# =====================================================
-
-# -----------------------------
-# 1. Outlook / Exchange Online
-# -----------------------------
-DOMAIN,outlook.cloud.microsoft
-DOMAIN,outlook.office.com
-DOMAIN,outlook.office365.com
-DOMAIN-SUFFIX,outlook.com
-DOMAIN-SUFFIX,protection.outlook.com
-DOMAIN-SUFFIX,mail.protection.outlook.com
-DOMAIN,smtp.office365.com
-DOMAIN,autodiscover.outlook.com
-DOMAIN,autodiscover-s.outlook.com
-DOMAIN-SUFFIX,outlookmobile.com
-DOMAIN-SUFFIX,acompli.net
-DOMAIN,substrate.office.com
-DOMAIN,attachments.office.net
-DOMAIN,officeclient.microsoft.com
-
-# -----------------------------
-# 2. Outlook 注册 / Microsoft Account
-# -----------------------------
-DOMAIN,signup.live.com
-DOMAIN,login.live.com
-DOMAIN,account.live.com
-DOMAIN,account.microsoft.com
-DOMAIN,login.microsoft.com
-DOMAIN,login.microsoftonline.com
-DOMAIN,login.windows.net
-DOMAIN,device.login.microsoftonline.com
-DOMAIN,ccs.login.microsoftonline.com
-DOMAIN,logincert.microsoftonline.com
-DOMAIN,loginex.microsoftonline.com
-DOMAIN,autologon.microsoftazuread-sso.com
-DOMAIN,account.activedirectory.windowsazure.com
-DOMAIN,accounts.accesscontrol.windows.net
-DOMAIN,enterpriseregistration.windows.net
-DOMAIN,auth.gfx.ms
-DOMAIN,c.live.com
-DOMAIN,mem.gfx.ms
-DOMAIN-SUFFIX,microsoftonline.com
-DOMAIN-SUFFIX,microsoftonline-p.com
-DOMAIN-SUFFIX,msauth.net
-DOMAIN-SUFFIX,msauthimages.net
-DOMAIN-SUFFIX,msftauth.net
-DOMAIN-SUFFIX,msftauthimages.net
-DOMAIN-SUFFIX,msftidentity.com
-DOMAIN-SUFFIX,msidentity.com
-DOMAIN-SUFFIX,auth.microsoft.com
-DOMAIN-SUFFIX,phonefactor.net
-DOMAIN-SUFFIX,hip.live.com
-
-# -----------------------------
-# 3. Microsoft 365 / Office
-# -----------------------------
-DOMAIN-SUFFIX,cloud.microsoft
-DOMAIN-SUFFIX,static.microsoft
-DOMAIN-SUFFIX,usercontent.microsoft
-DOMAIN-SUFFIX,office.net
-DOMAIN-SUFFIX,officeapps.live.com
-DOMAIN-SUFFIX,online.office.com
-DOMAIN-SUFFIX,office365.com
-DOMAIN-SUFFIX,office.com
-DOMAIN,office.live.com
-DOMAIN,officeredir.microsoft.com
-DOMAIN,officepreviewredir.microsoft.com
-DOMAIN,go.microsoft.com
-DOMAIN,officecdn.microsoft.com
-
-# -----------------------------
-# 4. Microsoft Live / Account
-# -----------------------------
-DOMAIN,storage.live.com
-DOMAIN,login.windows-ppe.net
-DOMAIN,account.live.com
-DOMAIN,signup.live.com
-
-# -----------------------------
-# 5. Microsoft Verification / CAPTCHA
-# -----------------------------
-DOMAIN,c.bing.com
-DOMAIN,client.wns.windows.com
-DOMAIN,dc.services.visualstudio.com
-DOMAIN,crl.microsoft.com
-DOMAIN-SUFFIX,aria.microsoft.com
-DOMAIN-SUFFIX,events.data.microsoft.com
-
-# -----------------------------
-# 6. Microsoft CDN / Static Resources
-# Only specific Microsoft resources; avoid forcing
-# all shared CDN traffic to DIRECT.
-# -----------------------------
-DOMAIN-SUFFIX,azureedge.net
-DOMAIN-SUFFIX,msedge.net
-DOMAIN-SUFFIX,akamaized.net
-DOMAIN,ajax.aspnetcdn.com
-DOMAIN,auth.gfx.ms
-
-# -----------------------------
-# 7. Outlook Mail Protection
-# -----------------------------
-DOMAIN-SUFFIX,mx.microsoft
-DOMAIN-SUFFIX,protection.outlook.com
-DOMAIN-SUFFIX,mail.protection.outlook.com
-
-# -----------------------------
-# End
-# =====================================================
+# Mihomo rule-provider: behavior: classical; format: yaml
+# Choose the routing policy in the parent RULE-SET rule.
+payload:
+  - "DOMAIN-SUFFIX,auth.microsoft.cn"
+  - "DOMAIN-SUFFIX,auth.microsoft.com"
+  - "DOMAIN-SUFFIX,cdn.office.net"
+  - "DOMAIN-SUFFIX,cloud.microsoft"
+  - "DOMAIN-SUFFIX,hip.live.com"
+  - "DOMAIN-SUFFIX,hsprotect.net"
+  - "DOMAIN-SUFFIX,microsoftonline-p.com"
+  - "DOMAIN-SUFFIX,microsoftonline.com"
+  - "DOMAIN-SUFFIX,msauth.cn"
+  - "DOMAIN-SUFFIX,msauth.net"
+  - "DOMAIN-SUFFIX,msauthimages.cn"
+  - "DOMAIN-SUFFIX,msauthimages.net"
+  - "DOMAIN-SUFFIX,msecnd.net"
+  - "DOMAIN-SUFFIX,msftauth.cn"
+  - "DOMAIN-SUFFIX,msftauth.net"
+  - "DOMAIN-SUFFIX,msftauthimages.cn"
+  - "DOMAIN-SUFFIX,msftauthimages.net"
+  - "DOMAIN-SUFFIX,msftidentity.com"
+  - "DOMAIN-SUFFIX,office.com"
+  - "DOMAIN-SUFFIX,office.net"
+  - "DOMAIN-SUFFIX,office365.com"
+  - "DOMAIN-SUFFIX,officeapps.live.com"
+  - "DOMAIN-SUFFIX,officewebapps.cn"
+  - "DOMAIN-SUFFIX,online.office.com"
+  - "DOMAIN-SUFFIX,outlook.com"
+  - "DOMAIN-SUFFIX,partner.microsoftonline-m-i.net.cn"
+  - "DOMAIN-SUFFIX,partner.microsoftonline-m.net.cn"
+  - "DOMAIN-SUFFIX,partner.microsoftonline-p.cn"
+  - "DOMAIN-SUFFIX,partner.microsoftonline-p.net.cn"
+  - "DOMAIN-SUFFIX,partner.microsoftonline.cn"
+  - "DOMAIN-SUFFIX,partner.office365.cn"
+  - "DOMAIN-SUFFIX,partner.officewebapps.cn"
+  - "DOMAIN-SUFFIX,partner.outlook.cn"
+  - "DOMAIN-SUFFIX,phonefactor.net"
+  - "DOMAIN-SUFFIX,protection.outlook.com"
+  - "DOMAIN-SUFFIX,px-cloud.net"
+  - "DOMAIN-SUFFIX,sharepoint.cn"
+  - "DOMAIN-SUFFIX,sharepoint.com"
+  - "DOMAIN-SUFFIX,sharepointonline.com"
+  - "DOMAIN-SUFFIX,sovcloud-static.cn"
+  - "DOMAIN-SUFFIX,sovcloud-usercontent.cn"
+  - "DOMAIN-SUFFIX,sovcloud.cn"
+  - "DOMAIN-SUFFIX,static.microsoft"
+  - "DOMAIN-SUFFIX,svc.ms"
+  - "DOMAIN-SUFFIX,usercontent.microsoft"
+  - "DOMAIN,aadcdn.msauth.cn"
+  - "DOMAIN,aadcdn.msauth.net"
+  - "DOMAIN,aadcdn.msftauth.net"
+  - "DOMAIN,account.live.com"
+  - "DOMAIN,accounts.accesscontrol.windows.net"
+  - "DOMAIN,acctcdn.msftauth.net"
+  - "DOMAIN,ajax.aspnetcdn.com"
+  - "DOMAIN,api.passwordreset.microsoftonline.com"
+  - "DOMAIN,apis.live.net"
+  - "DOMAIN,attachments.office365-net.cn"
+  - "DOMAIN,autologon.microsoftazuread-sso.com"
+  - "DOMAIN,c.live.com"
+  - "DOMAIN,ccs.login.microsoftonline.com"
+  - "DOMAIN,cdn.odc.officeapps.live.com"
+  - "DOMAIN,cdn.uci.officeapps.live.com"
+  - "DOMAIN,client.hsprotect.net"
+  - "DOMAIN,clientconfig.microsoftonline-p.net"
+  - "DOMAIN,collector-pxzc5j78di.hsprotect.net"
+  - "DOMAIN,crcldu.com"
+  - "DOMAIN,device.login.microsoftonline.com"
+  - "DOMAIN,df.cfp.microsoft.com"
+  - "DOMAIN,dvp.px-cloud.net"
+  - "DOMAIN,enterpriseregistration.windows.net"
+  - "DOMAIN,fpt.live.com"
+  - "DOMAIN,fst-ec.px-cloud.net"
+  - "DOMAIN,graph.microsoft.com"
+  - "DOMAIN,graph.windows.net"
+  - "DOMAIN,iframe.hsprotect.net"
+  - "DOMAIN,login-us.microsoftonline.com"
+  - "DOMAIN,login.live.com"
+  - "DOMAIN,login.microsoft.com"
+  - "DOMAIN,login.microsoftonline-p.com"
+  - "DOMAIN,login.microsoftonline.com"
+  - "DOMAIN,login.partner.microsoftonline.cn"
+  - "DOMAIN,login.windows.net"
+  - "DOMAIN,logincdn.msauth.net"
+  - "DOMAIN,logincdn.msftauth.net"
+  - "DOMAIN,logincert.microsoftonline.com"
+  - "DOMAIN,loginex.microsoftonline.com"
+  - "DOMAIN,mem.gfx.ms"
+  - "DOMAIN,microsoftgraph.chinacloudapi.cn"
+  - "DOMAIN,ms-sso.copilot.com"
+  - "DOMAIN,ms-sso.copilot.microsoft.com"
+  - "DOMAIN,nexus.microsoftonline-p.com"
+  - "DOMAIN,office.live.com"
+  - "DOMAIN,officeapps.live.com"
+  - "DOMAIN,outlook.cloud.microsoft"
+  - "DOMAIN,outlook.live.com"
+  - "DOMAIN,outlook.office.com"
+  - "DOMAIN,outlook.office365.com"
+  - "DOMAIN,partner.outlook.cn"
+  - "DOMAIN,passwordreset.microsoftonline.com"
+  - "DOMAIN,portal.partner.microsoftonline.cdnsvc.com"
+  - "DOMAIN,portal.partner.microsoftonline.cn"
+  - "DOMAIN,r4.partner.outlook.cn"
+  - "DOMAIN,res.cdn.office.net"
+  - "DOMAIN,res.public.onecdn.static.microsoft"
+  - "DOMAIN,shellprod.msocdn.com"
+  - "DOMAIN,signup.live.com"
+  - "DOMAIN,spoprod-a.akamaihd.net"
+  - "DOMAIN,stk.hsprotect.net"
+  - "DOMAIN,storage.live.com"
+  - "DOMAIN,www.microsoft.com"
+  - "DOMAIN,www.microsoft365.com"
+  - "DOMAIN,www.office.com"
+  - "DOMAIN,www.onedrive.com"
+  - "DOMAIN,www.outlook.com"
